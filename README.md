@@ -317,7 +317,7 @@ The project is **MIT** (see [LICENSE](LICENSE)). Neither the default nor extract
 
 ## 🙏 Credits
 
-The `pitch-replay` engine behind this project was created by **[Sujar Henry](https://github.com/Sujar-Henry/pitch-replay)** and is shared here under the MIT licence. Open tracking data comes from [Metrica Sports](https://github.com/metrica-sports/sample-data) and [SkillCorner](https://github.com/SkillCorner/opendata), loaded with [kloppy](https://github.com/PySport/kloppy).
+Open tracking data comes from [Metrica Sports](https://github.com/metrica-sports/sample-data) and [SkillCorner](https://github.com/SkillCorner/opendata), loaded with [kloppy](https://github.com/PySport/kloppy).
 
 <div align="center">
 
