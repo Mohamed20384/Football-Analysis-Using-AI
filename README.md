@@ -1,8 +1,8 @@
 <div align="center">
 
-# ⚽ pitch-replay
+# ⚽ Football Analysis Using AI
 
-**Turn football tracking data, or your own broadcast footage, into an interactive replay with live tactical stats.**
+Built on the `pitch-replay` engine. **Turn football tracking data, or your own broadcast footage, into an interactive replay with live tactical stats.**
 
 Moving players on an anti-aliased pitch · possession and passes · space control · defensive lines · team shape · speeds and sprints · 1080p MP4 export
 
@@ -43,8 +43,8 @@ Moving players on an anti-aliased pitch · possession and passes · space contro
 Install [uv](https://docs.astral.sh/uv/getting-started/installation/), then:
 
 ```sh
-git clone https://github.com/Mohamed20384/pitch-replay.git
-cd pitch-replay
+git clone https://github.com/Mohamed20384/Football-Analysis-Using-AI.git
+cd Football-Analysis-Using-AI
 uv venv --python 3.12
 uv pip install -e ".[dev]"
 uv run --no-editable pitch-replay demo
@@ -317,7 +317,7 @@ The project is **MIT** (see [LICENSE](LICENSE)). Neither the default nor extract
 
 ## 🙏 Credits
 
-pitch-replay was created by **[Sujar Henry](https://github.com/Sujar-Henry/pitch-replay)** and is shared here under the MIT licence. Open tracking data comes from [Metrica Sports](https://github.com/metrica-sports/sample-data) and [SkillCorner](https://github.com/SkillCorner/opendata), loaded with [kloppy](https://github.com/PySport/kloppy).
+The `pitch-replay` engine behind this project was created by **[Sujar Henry](https://github.com/Sujar-Henry/pitch-replay)** and is shared here under the MIT licence. Open tracking data comes from [Metrica Sports](https://github.com/metrica-sports/sample-data) and [SkillCorner](https://github.com/SkillCorner/opendata), loaded with [kloppy](https://github.com/PySport/kloppy).
 
 <div align="center">
 
